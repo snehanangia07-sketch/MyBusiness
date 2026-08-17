@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eka designs — handmade beaded bracelets</title>
+<meta name="description" content="Eka designs makes beaded bracelets by hand, one bead at a time. Choose your colours and your wrist size, or ask for a custom piece.">
+<meta name="theme-color" content="#3a0b1e">
+
+<meta property="og:title" content="Eka designs — handmade beaded bracelets">
+<meta property="og:description" content="Beaded bracelets strung by hand, in your colours and your size.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/eka-bracelets.jpg">
+
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1&family=Figtree:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Marks the document as scripted, so the scroll-reveal styles only ever
+     hide content on browsers that can bring it back. -->
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="index.html" aria-label="Eka designs, home">
+      <img src="images/eka-wordmark.png" width="520" height="190" alt="Eka designs — hand made with love">
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="nav-toggle__text">Menu</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="collections.html">Collection</a></li>
+        <li><a href="custom-orders.html">Custom orders</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Signature element: a thread of beads down the page, one bead per section.
+     Built by js/main.js from the sections that are actually present. -->
+<nav class="rail" aria-label="Sections on this page"></nav>
+
+<main id="main">
+
+  <!-- Hero ------------------------------------------------------------- -->
+  <section class="hero band--wine" data-section="Top" id="top">
+    <div class="wrap hero__grid">
+      <div class="reveal">
+        <p class="eyebrow">Handmade in Bengaluru</p><!-- TODO: confirm city -->
+        <h1 class="hero__title">No two are exactly <em>alike.</em></h1>
+        <p class="lead">
+          Every Eka bracelet is strung by hand, one bead at a time. Tell us your
+          colours and your wrist size, and the one you get was made for you —
+          not pulled off a shelf.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="collections.html">See the collection</a>
+          <a class="btn btn--ghost" href="custom-orders.html">Ask for a custom piece</a>
+        </div>
+      </div>
+
+      <figure class="hero__figure reveal" data-delay="120">
+        <div class="hero__frame">
+          <img src="images/eka-bracelets.jpg" width="1000" height="1245"
+               alt="Three Eka designs bracelets on their card: large frosted rose beads, small faceted blush crystals, and a fine fuchsia strand."
+               fetchpriority="high">
+        </div>
+        <figcaption class="hero__caption">The Rose Trio — rose quartz, blush crystal, fuchsia line</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Collection teaser ------------------------------------------------ -->
+  <section class="band" data-section="Collection" id="collection">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">The collection</p>
+        <h2>Three colourways, worn together or one at a time.</h2>
+        <p class="lead">
+          Each is strung on strong jewellery elastic and double-knotted, so it
+          stretches over your hand and holds its shape.
+        </p>
+      </div>
+
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card__media">
+            <div class="strand" data-beads="26" style="--c1:#f3a8be; --c2:#f7c6d4"></div>
+          </div>
+          <h3 class="card__title">Rose Quartz</h3>
+          <p class="card__desc">
+            Large frosted pink rounds with small clear spacers between them. The
+            quietest of the three, and the one that goes with everything.
+          </p>
+          <dl class="spec">
+            <div><dt>Beads</dt><dd>8 mm round</dd></div>
+            <div><dt>Fit</dt><dd>Stretch, 6–7 in</dd></div>
+          </dl>
+          <div class="card__foot">
+            <span class="price">from &#8377;349</span><!-- TODO: confirm price -->
+            <a class="btn btn--ghost" href="contact.html?piece=Rose%20Quartz">Enquire</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-delay="100">
+          <div class="card__media">
+            <div class="strand" data-beads="34" style="--c1:#f8cfc2; --c2:#fbe3da"></div>
+          </div>
+          <h3 class="card__title">Blush Crystal</h3>
+          <p class="card__desc">
+            Small faceted beads that catch the light as your wrist moves. Warmer
+            and peachier than it photographs.
+          </p>
+          <dl class="spec">
+            <div><dt>Beads</dt><dd>4 mm faceted</dd></div>
+            <div><dt>Fit</dt><dd>Stretch, 6–7 in</dd></div>
+          </dl>
+          <div class="card__foot">
+            <span class="price">from &#8377;399</span><!-- TODO: confirm price -->
+            <a class="btn btn--ghost" href="contact.html?piece=Blush%20Crystal">Enquire</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-delay="200">
+          <div class="card__media">
+            <div class="strand" data-beads="42" style="--c1:#e0247e; --c2:#f45fa0"></div>
+          </div>
+          <h3 class="card__title">Fuchsia Line</h3>
+          <p class="card__desc">
+            A fine seed-bead strand in bright fuchsia. Almost weightless, and
+            the one that makes the other two look intentional.
+          </p>
+          <dl class="spec">
+            <div><dt>Beads</dt><dd>2 mm seed</dd></div>
+            <div><dt>Fit</dt><dd>Stretch, 6–7 in</dd></div>
+          </dl>
+          <div class="card__foot">
+            <span class="price">from &#8377;299</span><!-- TODO: confirm price -->
+            <a class="btn btn--ghost" href="contact.html?piece=Fuchsia%20Line">Enquire</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="btn-row reveal">
+        <a class="btn btn--primary" href="collections.html">See all of it, and build a colourway</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why handmade ----------------------------------------------------- -->
+  <section class="band band--blush" data-section="Why handmade" id="why">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Why handmade</p>
+        <h2>What you actually get for the difference in price.</h2>
+      </div>
+
+      <ul class="points">
+        <li class="reveal">
+          <h3>Strung, not stamped</h3>
+          <p>
+            Each bracelet is threaded on strong elastic by hand and knotted
+            twice, then the knot is pulled inside a bead so it never catches on
+            a sleeve.
+          </p>
+        </li>
+        <li class="reveal" data-delay="100">
+          <h3>Your colours, your size</h3>
+          <p>
+            Measure your wrist, pick your beads, and nothing is made until
+            you've chosen. A 6-inch wrist and a 7-inch wrist get different
+            bracelets, not the same one stretched.
+          </p>
+        </li>
+        <li class="reveal" data-delay="200">
+          <h3>Made in small batches</h3>
+          <p>
+            Only a few of each colourway exist at any time. That is why the
+            shades shift through the year — and why yours stays uncommon.
+          </p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Reviews ---------------------------------------------------------- -->
+  <section class="band" data-section="Reviews" id="reviews">
+    <div class="wrap">
+      <div class="strand-rule" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <!-- TODO: replace these with real quotes from real customers before the
+           site goes live. They are sample copy, kept to first names and cities
+           so no one is being quoted who did not say it. -->
+      <div class="quotes reveal" style="margin-top:3rem">
+        <div class="quotes__viewport">
+          <div class="quote" data-active="true">
+            <blockquote>
+              I asked for the pink stack in my sister's colours and it arrived
+              in four days, wrapped better than anything I've bought online.
+            </blockquote>
+            <cite>Ananya, Bengaluru</cite>
+          </div>
+          <div class="quote">
+            <blockquote>
+              I've worn mine every day since March, through the gym and the
+              shower, and not one bead has come loose.
+            </blockquote>
+            <cite>Meghna, Pune</cite>
+          </div>
+          <div class="quote">
+            <blockquote>
+              We ordered twenty as return gifts. Sneha matched them to the
+              invitation colour and still finished a week early.
+            </blockquote>
+            <cite>Ritu, Hyderabad</cite>
+          </div>
+        </div>
+
+        <div class="quotes__nav">
+          <button class="quotes__arrow" type="button" data-quote-step="-1" aria-label="Previous review">&#8249;</button>
+          <div class="quotes__dots"></div>
+          <button class="quotes__arrow" type="button" data-quote-step="1" aria-label="Next review">&#8250;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing call to action ------------------------------------------- -->
+  <section class="band band--wine" data-section="Enquire" id="enquire">
+    <div class="wrap wrap--narrow" style="text-align:center">
+      <div class="reveal">
+        <h2>Tell us the colours. We'll do the rest.</h2>
+        <p class="lead" style="margin-inline:auto">
+          Send a message with your wrist size and the shades you like. You'll
+          get a reply, a price, and a photo before anything is made.
+        </p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn--primary" href="contact.html">Start an enquiry</a>
+          <a class="btn btn--ghost" href="custom-orders.html">How custom orders work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__grid">
+      <div class="site-footer__mark">
+        <img src="images/eka-wordmark.png" width="520" height="190" alt="Eka designs — hand made with love">
+        <p>Beaded bracelets, made by hand in Bengaluru.</p><!-- TODO: confirm city -->
+      </div>
+
+      <div>
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collections.html">Collection</a></li>
+          <li><a href="custom-orders.html">Custom orders</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <!-- TODO: replace every contact detail below with the real ones -->
+        <h2>Reach us</h2>
+        <ul>
+          <li><a href="https://wa.me/919999999999">WhatsApp 99999 99999</a></li>
+          <li><a href="mailto:hello@ekadesigns.in">hello@ekadesigns.in</a></li>
+          <li><a href="https://instagram.com/eka.designs" rel="noopener">Instagram @eka.designs</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>&copy; <span data-year>2026</span> Eka designs. Hand made with love.</p>
+      <p>Student project — built for the IIMB web development course.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

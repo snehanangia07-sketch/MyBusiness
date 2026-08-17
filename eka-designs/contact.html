@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Eka designs</title>
+<meta name="description" content="Send Eka designs an enquiry about a bracelet, a custom colourway or a bulk order. Replies within a day.">
+<meta name="theme-color" content="#3a0b1e">
+
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1&family=Figtree:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="index.html" aria-label="Eka designs, home">
+      <img src="images/eka-wordmark.png" width="520" height="190" alt="Eka designs — hand made with love">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="nav-toggle__text">Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="collections.html">Collection</a></li>
+        <li><a href="custom-orders.html">Custom orders</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="band band--tight">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Contact</p>
+        <h1>Tell us what you're after.</h1>
+        <p class="lead">
+          Wrist size and a colour are enough to start. You'll get a reply
+          within a day, with a price before anything is made.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--tight" style="padding-top:0">
+    <div class="wrap contact-grid">
+
+      <!-- Enquiry form ------------------------------------------------- -->
+      <div>
+        <!-- TODO: replace YOUR_FORM_ID with the real Formspree endpoint.
+             Create a free form at https://formspree.io, then paste the id
+             here. Until that is done the form reports that it is not
+             connected rather than pretending to send. -->
+        <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+
+          <p class="form__status" role="status" aria-live="polite"></p>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required
+                     data-required-msg="We need a name to reply to.">
+              <p class="error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required
+                     data-required-msg="We need an email to send the quote to.">
+              <p class="error" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="phone">Phone <span class="hint">(optional — faster on WhatsApp)</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+              <p class="error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="wrist">Wrist size <span class="hint">(optional)</span></label>
+              <select id="wrist" name="wrist">
+                <option value="">Not sure yet</option>
+                <option>Under 6 in / 15 cm</option>
+                <option>6 in / 15 cm</option>
+                <option>6.5 in / 16.5 cm</option>
+                <option>7 in / 18 cm</option>
+                <option>Over 7 in / 18 cm</option>
+              </select>
+              <p class="error" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="interest">What's this about?</label>
+            <select id="interest" name="interest">
+              <option>The Rose Trio</option>
+              <option>Rose Quartz</option>
+              <option>Blush Crystal</option>
+              <option>Fuchsia Line</option>
+              <option>Custom order</option>
+              <option>Bulk or return gifts</option>
+              <option>Something else</option>
+            </select>
+            <p class="error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" required
+                      data-required-msg="Tell us a little about what you want."
+                      placeholder="Colours you like, the occasion, how many you need, and when."></textarea>
+            <p class="error" aria-live="polite"></p>
+          </div>
+
+          <!-- Spam trap: a real person never fills this in -->
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"
+                 aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+
+          <div class="btn-row" style="margin-top:0.5rem">
+            <button class="btn btn--primary" type="submit">Send enquiry</button>
+            <!-- TODO: replace with the real WhatsApp number -->
+            <a class="btn btn--wa" href="https://wa.me/919999999999" rel="noopener">Message on WhatsApp</a>
+          </div>
+        </form>
+      </div>
+
+      <!-- Details and FAQ ---------------------------------------------- -->
+      <div>
+        <h2 style="font-size:var(--fs-h3)">Or reach us directly</h2>
+
+        <!-- TODO: replace every detail below with the real ones -->
+        <dl class="detail-list">
+          <div>
+            <dt>WhatsApp</dt>
+            <dd><a href="https://wa.me/919999999999">+91 99999 99999</a></dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:hello@ekadesigns.in">hello@ekadesigns.in</a></dd>
+          </div>
+          <div>
+            <dt>Instagram</dt>
+            <dd><a href="https://instagram.com/eka.designs" rel="noopener">@eka.designs</a></dd>
+          </div>
+          <div>
+            <dt>Where we are</dt>
+            <dd>Bengaluru, Karnataka. Studio visits by appointment.</dd>
+          </div>
+          <div>
+            <dt>Replies</dt>
+            <dd>Monday to Saturday, usually within a day.</dd>
+          </div>
+        </dl>
+
+        <div class="strand-rule" aria-hidden="true" style="margin:2.5rem 0">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <h2 style="font-size:var(--fs-h3)">Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>How do I measure my wrist?</summary>
+            <p>
+              Wrap a strip of paper around the narrowest part of your wrist,
+              mark where it meets, and measure the strip against a ruler. Send
+              us that number — we add the stretch allowance ourselves.
+            </p>
+          </details>
+          <details>
+            <summary>How long does an order take?</summary>
+            <p>
+              A single bracelet from the collection takes one to two days. A
+              custom piece takes five to seven. Bulk orders need two to three
+              weeks depending on size.
+            </p>
+          </details>
+          <details>
+            <summary>Do you ship outside Bengaluru?</summary>
+            <p>
+              Yes, anywhere in India by courier. Local orders in Bengaluru can
+              be hand-delivered.<!-- TODO: confirm shipping -->
+            </p>
+          </details>
+          <details>
+            <summary>What if it doesn't fit?</summary>
+            <p>
+              Send it back and it gets restrung to the right size at no charge.
+              That is the advantage of everything being made by hand.
+            </p>
+          </details>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__grid">
+      <div class="site-footer__mark">
+        <img src="images/eka-wordmark.png" width="520" height="190" alt="Eka designs — hand made with love">
+        <p>Beaded bracelets, made by hand in Bengaluru.</p><!-- TODO: confirm city -->
+      </div>
+      <div>
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collections.html">Collection</a></li>
+          <li><a href="custom-orders.html">Custom orders</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <!-- TODO: replace every contact detail below with the real ones -->
+        <h2>Reach us</h2>
+        <ul>
+          <li><a href="https://wa.me/919999999999">WhatsApp 99999 99999</a></li>
+          <li><a href="mailto:hello@ekadesigns.in">hello@ekadesigns.in</a></li>
+          <li><a href="https://instagram.com/eka.designs" rel="noopener">Instagram @eka.designs</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p>&copy; <span data-year>2026</span> Eka designs. Hand made with love.</p>
+      <p>Student project — built for the IIMB web development course.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
