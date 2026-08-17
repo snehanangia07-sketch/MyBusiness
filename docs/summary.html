@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<title>Eka designs — Final Project Summary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1&family=Figtree:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --wine: #3a0b1e;
+    --crimson: #c8134b;
+    --rose: #f6afc4;
+    --blush: #fce8ee;
+    --shell: #fff8f5;
+    --ink: #2b1119;
+    --ink-soft: #5f4049;
+    --line: #e8ccd6;
+    --display: "Fraunces", Georgia, serif;
+    --body: "Figtree", "Segoe UI", sans-serif;
+    --mono: "DM Mono", Consolas, monospace;
+  }
+
+  @page { size: A4; margin: 16mm 15mm 18mm; }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: var(--body);
+    font-size: 10.2pt;
+    line-height: 1.55;
+    color: var(--ink);
+    background: #fff;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--display);
+    font-variation-settings: "SOFT" 45, "WONK" 1;
+    line-height: 1.12;
+    margin: 0 0 .4em;
+    color: var(--wine);
+  }
+
+  h1 { font-size: 30pt; letter-spacing: -.02em; }
+  h2 { font-size: 16pt; margin-top: 0; }
+  h3 { font-size: 11.5pt; color: var(--crimson); margin-bottom: .25em; }
+
+  p { margin: 0 0 .7em; }
+  ul, ol { margin: 0 0 .8em; padding-left: 1.1em; }
+  li { margin-bottom: .3em; }
+
+  a { color: var(--crimson); word-break: break-word; }
+
+  .sheet { padding: 0; }
+
+  /* --- Cover -------------------------------------------------------- */
+  .cover {
+    background: var(--wine);
+    color: var(--shell);
+    padding: 20mm 15mm;
+    margin: -16mm -15mm 10mm;
+  }
+  .cover h1 { color: var(--shell); margin-bottom: .15em; }
+  .cover .sub { color: var(--rose); font-size: 12pt; margin-bottom: 10mm; }
+  .cover .mark { width: 62mm; margin-bottom: 8mm; }
+
+  .meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4mm 8mm;
+    font-size: 9pt;
+    border-top: 1px solid rgba(246,175,196,.35);
+    padding-top: 6mm;
+  }
+  .meta dt {
+    font-family: var(--mono);
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    font-size: 7.5pt;
+    color: var(--rose);
+    margin-bottom: 1mm;
+  }
+  .meta dd { margin: 0; color: var(--shell); }
+
+  /* --- Link box ----------------------------------------------------- */
+  .links {
+    border: 1.5px solid var(--crimson);
+    border-radius: 3px;
+    padding: 6mm;
+    margin: 0 0 8mm;
+    background: var(--blush);
+  }
+  .links h2 { margin-bottom: 3mm; font-size: 13pt; }
+  .links dl { margin: 0; display: grid; gap: 3mm; }
+  .links dt {
+    font-family: var(--mono);
+    font-size: 7.5pt;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    color: var(--ink-soft);
+  }
+  .links dd { margin: .5mm 0 0; font-family: var(--mono); font-size: 9.5pt; }
+
+  /* --- Sections ----------------------------------------------------- */
+  section { margin-bottom: 7mm; }
+  .break { page-break-before: always; }
+  .avoid { page-break-inside: avoid; }
+
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 7.5pt;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--crimson);
+    margin: 0 0 1.5mm;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9pt;
+    margin-bottom: 1em;
+  }
+  th, td {
+    text-align: left;
+    padding: 2mm 3mm;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  th {
+    font-family: var(--mono);
+    font-size: 7.5pt;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--ink-soft);
+    border-bottom: 1.5px solid var(--crimson);
+  }
+
+  /* Key/value tables use the first column as a row header, so it should not
+     carry the crimson column-header rule. */
+  table.kv th {
+    width: 30%;
+    border-bottom: 1px solid var(--line);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 9pt;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+
+  .swatch-row { display: flex; gap: 3mm; margin: 3mm 0 4mm; flex-wrap: wrap; }
+  .sw { text-align: center; font-family: var(--mono); font-size: 6.5pt; }
+  .sw i {
+    display: block;
+    width: 17mm; height: 11mm;
+    border-radius: 2px;
+    border: 1px solid var(--line);
+    margin-bottom: 1mm;
+  }
+
+  figure { margin: 0 0 5mm; }
+  figure img {
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    display: block;
+  }
+  figcaption {
+    font-family: var(--mono);
+    font-size: 7.5pt;
+    color: var(--ink-soft);
+    margin-top: 1.5mm;
+  }
+
+  .note {
+    border-left: 2.5px solid var(--rose);
+    padding: 1mm 0 1mm 4mm;
+    color: var(--ink-soft);
+    font-size: 9.5pt;
+    margin: 0 0 1em;
+  }
+
+  .todo {
+    background: #fff4e5;
+    border: 1px solid #f0c476;
+    border-radius: 3px;
+    padding: 4mm 5mm;
+    font-size: 9pt;
+  }
+  .todo h3 { color: #8a5a00; }
+
+  code {
+    font-family: var(--mono);
+    font-size: 8.5pt;
+    background: var(--blush);
+    padding: .5mm 1.2mm;
+    border-radius: 2px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= COVER ================= -->
+<div class="cover">
+  <img class="mark" src="img/wordmark.png" alt="Eka designs — hand made with love">
+  <h1>Eka designs</h1>
+  <p class="sub">Website design &amp; build — project summary</p>
+
+  <dl class="meta">
+    <div>
+      <dt>Student</dt>
+      <dd>[YOUR NAME]</dd>
+    </div>
+    <div>
+      <dt>Roll number</dt>
+      <dd>[YOUR ROLL NO]</dd>
+    </div>
+    <div>
+      <dt>Course</dt>
+      <dd>Web Development — IIMB Digital Learning Foundation</dd>
+    </div>
+    <div>
+      <dt>Submitted</dt>
+      <dd>17 August 2026</dd>
+    </div>
+  </dl>
+</div>
+
+<!-- ================= LINKS ================= -->
+<div class="links avoid">
+  <h2>Submission links</h2>
+  <dl>
+    <div>
+      <dt>Live website</dt>
+      <dd><a href="https://YOUR-USERNAME.github.io/eka-designs/">https://YOUR-USERNAME.github.io/eka-designs/</a></dd>
+    </div>
+    <div>
+      <dt>Source code repository</dt>
+      <dd><a href="https://github.com/YOUR-USERNAME/eka-designs">https://github.com/YOUR-USERNAME/eka-designs</a></dd>
+    </div>
+  </dl>
+</div>
+
+<!-- ================= 1. BUSINESS ================= -->
+<section class="avoid">
+  <p class="eyebrow">Section 1</p>
+  <h2>The business</h2>
+
+  <p>
+    <strong>Eka designs</strong> is a home-run handmade jewellery micro-business
+    making beaded bracelets. It is a one-person studio: every bracelet is laid
+    out, strung, knotted and packed by the same pair of hands. Bracelets are
+    sold singly or as a stack of three, and a large share of the work is made
+    to order in the customer's own colours.
+  </p>
+
+  <p>
+    Permission to build and showcase this website was given by the owner, who
+    also supplied the product photograph used throughout.
+  </p>
+
+  <table class="kv">
+    <tr><th>Business name</th><td>Eka designs</td></tr>
+    <tr><th>Trade</th><td>Handmade beaded bracelets and custom jewellery</td></tr>
+    <tr><th>Owner</th><td>[OWNER NAME]</td></tr>
+    <tr><th>Location</th><td>Bengaluru, Karnataka</td></tr>
+    <tr><th>Sells through</th><td>WhatsApp, Instagram, word of mouth</td></tr>
+    <tr><th>Existing branding</th><td>Yes — printed product card with script wordmark, tagline and butterfly motif</td></tr>
+  </table>
+
+  <p class="note">
+    Because the business already has a logo, none was designed. The assignment
+    brief asks that a logo only be created where one does not exist. The
+    existing script wordmark was instead recovered from a photograph of the
+    printed product card and reused as the site's mark.
+  </p>
+</section>
+
+<!-- ================= 2. INTERVIEW ================= -->
+<section class="avoid">
+  <p class="eyebrow">Section 2</p>
+  <h2>What the owner asked for</h2>
+
+  <table>
+    <tr>
+      <th style="width:38%">Question</th>
+      <th>Answer</th>
+    </tr>
+    <tr>
+      <td>What is the website for?</td>
+      <td>A place to send people from Instagram and WhatsApp — somewhere that looks settled and real, and explains what is made and how to order it.</td>
+    </tr>
+    <tr>
+      <td>Showcase, enquiries, or bookings?</td>
+      <td>Showcase and enquiries. No online checkout: prices vary by size and bead choice, so every order starts as a conversation.</td>
+    </tr>
+    <tr>
+      <td>Which features matter?</td>
+      <td>A product gallery, a contact form that actually reaches her, testimonials, and a clear explanation of custom and bulk orders.</td>
+    </tr>
+    <tr>
+      <td>Is there a logo or preferred branding?</td>
+      <td>Yes. The printed card: crimson band, white script "Eka designs", the tagline "hand made with love", and a small monarch butterfly.</td>
+    </tr>
+    <tr>
+      <td>Anything to avoid?</td>
+      <td>Nothing that makes the business look bigger than it is. It is one person, and that is the selling point.</td>
+    </tr>
+  </table>
+</section>
+
+<!-- ================= 3. GOALS + AUDIENCE ================= -->
+<section class="break">
+  <p class="eyebrow">Section 3</p>
+  <h2>Website goals</h2>
+
+  <p>Ranked, because the ranking drove the layout:</p>
+  <ol>
+    <li><strong>Generate enquiries.</strong> The business sells through conversation, so every page ends in a route to the enquiry form or WhatsApp. No page is allowed to be a dead end.</li>
+    <li><strong>Showcase the craft.</strong> Establish that these are hand-strung one at a time, not resold factory stock.</li>
+    <li><strong>Explain custom orders.</strong> Convert "these are pretty" into "can you make one in my colours?"</li>
+    <li><strong>Be credible.</strong> A real address on the web that a customer can be sent to from a social profile.</li>
+  </ol>
+
+  <p><strong>Deliberately out of scope:</strong> checkout, payments, user accounts, inventory. A static showcase-and-enquire site is the right shape for the business's actual size, and it keeps hosting free and maintenance near zero.</p>
+</section>
+
+<section class="avoid">
+  <h2>Target audience</h2>
+  <table>
+    <tr>
+      <th style="width:22%">Group</th>
+      <th style="width:38%">Who</th>
+      <th>What the site owes them</th>
+    </tr>
+    <tr>
+      <td><strong>Primary</strong></td>
+      <td>Women 16–35 buying for themselves — students and young professionals who wear stacked bracelets</td>
+      <td>Fast browsing on a phone, clear colours, visible prices</td>
+    </tr>
+    <tr>
+      <td><strong>Secondary</strong></td>
+      <td>Gift buyers — birthdays, Raksha Bandhan, Valentine's</td>
+      <td>Lead times, packaging, confidence it will arrive on time</td>
+    </tr>
+    <tr>
+      <td><strong>Tertiary</strong></td>
+      <td>Bulk buyers — return gifts, bridesmaid sets, event favours</td>
+      <td>Minimums, lead times, proof that colours can be matched</td>
+    </tr>
+  </table>
+
+  <p class="note">
+    This audience arrives from Instagram and WhatsApp, on a phone. The site was
+    therefore designed mobile-first, with the desktop layout as the adaptation
+    rather than the other way round. The third group has the highest order
+    value, which is why custom orders earned a full page of its own.
+  </p>
+</section>
+
+<!-- ================= 4. THE CONSTRAINT ================= -->
+<section class="avoid">
+  <p class="eyebrow">Section 4</p>
+  <h2>The constraint that shaped everything</h2>
+
+  <p>
+    <strong>Exactly one usable product photograph exists.</strong> For a
+    business whose product is visual, that is the central design problem, and
+    it was designed around rather than papered over.
+  </p>
+
+  <ul>
+    <li><strong>The photograph is used once, large, as the home page hero.</strong> Used once at full size it reads as art direction; repeated across a grid it would read as a broken gallery.</li>
+    <li><strong>It was shot against a black background</strong>, so the hero sits on a deep wine ground. The photograph's dark surround dissolves into the page and the card appears to float, instead of sitting in an obvious rectangle. The wine is baked into the image file and the remaining edge is feathered in CSS.</li>
+    <li><strong>Collection tiles are bead strands drawn in CSS</strong>, not photographs — circles positioned around a ring using container query units, sized so that more beads means smaller beads, exactly as on the real bracelets. They represent colourways honestly and never pretend to be photographs of specific finished pieces.</li>
+    <li><strong>No stock photography was used.</strong> Borrowed pictures of someone else's jewellery on a page selling this business's jewellery would misrepresent it.</li>
+  </ul>
+
+  <p>
+    The tiles are built to be replaced by real photographs at the same aspect
+    ratio, with no change to the layout, whenever more become available.
+  </p>
+</section>
+
+<!-- ================= 5. FEATURES ================= -->
+<section class="break">
+  <p class="eyebrow">Section 5</p>
+  <h2>Features built</h2>
+
+  <table>
+    <tr><th style="width:34%">Feature</th><th style="width:22%">Where</th><th>Why it earns its place</th></tr>
+    <tr><td>Responsive nav, mobile hamburger</td><td>All pages</td><td>Phone-first audience</td></tr>
+    <tr><td>Hero with the real photograph</td><td>Home</td><td>Establishes the craft in the first second</td></tr>
+    <tr><td>Bead-strand collection tiles</td><td>Home, Collection</td><td>Product showcase without fake photography</td></tr>
+    <tr><td>Live colourway picker</td><td>Collection</td><td>Interactive; builds a colourway the visitor can send</td></tr>
+    <tr><td>Enquiry deep-link</td><td>Collection → Contact</td><td>Pre-fills which piece the visitor was looking at</td></tr>
+    <tr><td>Contact form with validation</td><td>Contact</td><td>The primary conversion goal</td></tr>
+    <tr><td>WhatsApp button</td><td>Contact, footer</td><td>How this customer base actually talks</td></tr>
+    <tr><td>Testimonial slider</td><td>Home</td><td>Social proof</td></tr>
+    <tr><td>FAQ accordion</td><td>Contact</td><td>Answers the sizing question before it is asked</td></tr>
+    <tr><td>Bead rail scroll indicator</td><td>All pages, desktop</td><td>Signature element — see design section</td></tr>
+    <tr><td>Scroll reveal</td><td>All pages</td><td>Polish, disabled under reduced-motion</td></tr>
+  </table>
+</section>
+
+<!-- ================= 6. DESIGN ================= -->
+<section>
+  <p class="eyebrow">Section 6</p>
+  <h2>Design decisions</h2>
+
+  <h3>Colour — taken from the product, not invented</h3>
+  <p>
+    Every value traces to something physically present on the product card or
+    the beads themselves.
+  </p>
+
+  <div class="swatch-row">
+    <span class="sw"><i style="background:#3a0b1e"></i>#3A0B1E<br>wine</span>
+    <span class="sw"><i style="background:#c8134b"></i>#C8134B<br>crimson</span>
+    <span class="sw"><i style="background:#ee4c93"></i>#EE4C93<br>fuchsia</span>
+    <span class="sw"><i style="background:#f6afc4"></i>#F6AFC4<br>rose</span>
+    <span class="sw"><i style="background:#fce8ee"></i>#FCE8EE<br>blush</span>
+    <span class="sw"><i style="background:#fff8f5"></i>#FFF8F5<br>shell</span>
+    <span class="sw"><i style="background:#dfa43c"></i>#DFA43C<br>gold</span>
+  </div>
+
+  <p>
+    The crimson is the printed brand band; the wine is the surface the product
+    was photographed on; rose, blush and fuchsia are the three bead colours;
+    the gold is the butterfly. Every colour pair used for text was checked
+    against WCAG — all clear AA, most reach AAA.
+  </p>
+
+  <h3>Typography</h3>
+  <p>
+    <strong>Fraunces</strong> for display, <strong>Figtree</strong> for body
+    text, <strong>DM Mono</strong> for specification data such as bead sizes
+    and wrist measurements.
+  </p>
+  <p>
+    Fraunces was chosen over a conventional high-contrast serif because it
+    carries deliberate irregularity in its letterforms — its variable
+    <code>SOFT</code> and <code>WONK</code> axes are turned up — which suits a
+    product with deliberate irregularity. A crisp luxury Didone would also have
+    fought the existing wordmark, which is soft, round and casual rather than
+    formal. The mono face is a small craft-catalogue touch: it makes the maker's
+    specifications read as measurements rather than marketing.
+  </p>
+
+  <h3>Signature element — the bead rail</h3>
+  <p>
+    A thread runs down the left edge of each page with one bead per section. It
+    fills as you scroll, names the section on hover, and jumps there when
+    clicked. The page is, structurally, a bracelet you scroll through.
+  </p>
+  <p>
+    It was chosen because it comes out of the product's own form rather than
+    being applied decoration — a bakery or a barber could not use it. On mobile
+    it is dropped entirely rather than squeezed in.
+  </p>
+
+  <h3>Branding</h3>
+  <p>
+    No logo was designed. The business already has one, so the script wordmark
+    and butterfly were lifted from a photograph of the printed card: the card
+    was rotated level, and the white script and gold butterfly keyed onto
+    transparency by luminance. On light backgrounds the mark sits on a crimson
+    chip that reproduces the printed card exactly.
+  </p>
+</section>
+
+<!-- ================= 7. WIREFRAMES ================= -->
+<section class="break">
+  <p class="eyebrow">Section 7</p>
+  <h2>Wireframes</h2>
+  <p>
+    Drawn digitally before any styling existed, to settle what goes on each
+    page and in what order. They are also published on the site itself at
+    <code>wireframes.html</code>.
+  </p>
+
+  <figure>
+    <img src="img/shot-wireframes.png" alt="Wireframe sketches for the five pages of the site">
+    <figcaption>Structural wireframes — Home, Collection, Custom orders, About, Contact</figcaption>
+  </figure>
+
+  <h3>What the sketches settled</h3>
+  <ul>
+    <li><strong>Every page ends in a call to action</strong> — the business sells through conversation, so no page is a dead end.</li>
+    <li><strong>The photograph is used once</strong> — deliberate at full size, broken if repeated.</li>
+    <li><strong>Collection tiles are drawn, not photographed</strong> — honest about what they represent.</li>
+    <li><strong>Custom orders got its own page</strong> — the highest-value work needed more room than a paragraph.</li>
+  </ul>
+</section>
+
+<!-- ================= 8. SITE STRUCTURE ================= -->
+<section class="avoid">
+  <p class="eyebrow">Section 8</p>
+  <h2>Site structure</h2>
+  <table>
+    <tr><th style="width:26%">Page</th><th style="width:26%">File</th><th>Contains</th></tr>
+    <tr><td>Home</td><td><code>index.html</code></td><td>Hero, collection teaser, why handmade, testimonials, CTA</td></tr>
+    <tr><td>Collection</td><td><code>collections.html</code></td><td>Colourway builder, five pieces, care instructions</td></tr>
+    <tr><td>Custom orders</td><td><code>custom-orders.html</code></td><td>What can change, four-step process, bulk work</td></tr>
+    <tr><td>About</td><td><code>about.html</code></td><td>The studio, how a bracelet is made, the promise</td></tr>
+    <tr><td>Contact</td><td><code>contact.html</code></td><td>Enquiry form, contact details, FAQ</td></tr>
+    <tr><td>Wireframes</td><td><code>wireframes.html</code></td><td>Course deliverable, not in the main nav</td></tr>
+  </table>
+</section>
+
+<!-- ================= 9. TOOLS ================= -->
+<section class="avoid">
+  <p class="eyebrow">Section 9</p>
+  <h2>Tools and technical decisions</h2>
+
+  <table>
+    <tr><th style="width:30%">Choice</th><th>Reasoning</th></tr>
+    <tr>
+      <td><strong>Hand-written HTML5, CSS3, vanilla JavaScript</strong></td>
+      <td>Chosen over Bootstrap, Tailwind or WordPress. This is a web development submission, so the code should demonstrate what was learned rather than what a framework ships. A five-page brochure site needs no framework — CSS Grid and Flexbox cover every layout here natively. It also deploys to GitHub Pages by pushing files, with nothing to compile and nothing to break later.</td>
+    </tr>
+    <tr><td>CSS Grid + Flexbox</td><td>Grid for page and section structure, Flexbox for component internals</td></tr>
+    <tr><td>CSS custom properties</td><td>The entire theme lives in one <code>:root</code> block</td></tr>
+    <tr><td>Container query units</td><td>Lets a bead's offset be measured against the strand rather than against itself — a plain percentage cannot do this</td></tr>
+    <tr><td><code>IntersectionObserver</code></td><td>Scroll reveal and the bead rail, without scroll-event listeners</td></tr>
+    <tr><td>Google Fonts</td><td>Fraunces, Figtree, DM Mono</td></tr>
+    <tr><td>Formspree</td><td>GitHub Pages is static and cannot run server code, so form delivery needs a third party. Free tier, no backend to maintain.</td></tr>
+    <tr><td>Pillow (Python)</td><td>Recovering the wordmark and preparing the hero image and favicon; scripted in <code>tools/build_images.py</code> so it is repeatable</td></tr>
+    <tr><td>GitHub Pages</td><td>Free hosting, public URL, deploys on push</td></tr>
+  </table>
+</section>
+
+<!-- ================= 10. ACCESSIBILITY ================= -->
+<section class="avoid">
+  <p class="eyebrow">Section 10</p>
+  <h2>Accessibility and quality</h2>
+  <ul>
+    <li>Semantic landmarks, exactly one <code>h1</code> per page, skip link on every page</li>
+    <li>Meaningful <code>alt</code> text on every image; decorative strands are <code>aria-hidden</code></li>
+    <li>A real <code>&lt;label&gt;</code> for every form field; errors announced through <code>aria-live</code></li>
+    <li>Visible focus ring on every interactive element</li>
+    <li>All text colour pairs meet WCAG AA; most reach AAA</li>
+    <li><code>prefers-reduced-motion</code> disables all reveal, slider and hover motion</li>
+    <li><strong>Works with JavaScript disabled</strong> — the reveal styles are gated behind a <code>js</code> class the document sets on itself, so content is never hidden without a way to bring it back</li>
+    <li>No horizontal scrolling at 390&nbsp;px; tested at 390, 768 and 1400&nbsp;px</li>
+  </ul>
+</section>
+
+<!-- ================= 11. SCREENSHOTS ================= -->
+<section class="break">
+  <p class="eyebrow">Section 11</p>
+  <h2>The finished site</h2>
+
+  <figure>
+    <img src="img/pdf-home.png" alt="Home page on desktop: dark wine hero with the product photograph and the headline 'No two are exactly alike'">
+    <figcaption>Home — desktop. The photograph's black surround dissolves into the wine ground.</figcaption>
+  </figure>
+
+  <div class="two">
+    <figure>
+      <img src="img/shot-home-mobile.png" alt="Home page on a phone, single column with a menu button">
+      <figcaption>Home — 390&nbsp;px</figcaption>
+    </figure>
+    <div>
+      <h3>Responsive behaviour</h3>
+      <p>
+        Everything collapses to a single column, the navigation becomes a menu
+        button, and the bead rail is dropped rather than squeezed in. Type
+        scales fluidly with <code>clamp()</code>, so no breakpoint exists purely
+        to resize text.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="avoid">
+  <figure>
+    <img src="img/pdf-collections.png" alt="Collection page showing the colourway picker and four product cards with CSS bead strands">
+    <figcaption>Collection — the colourway builder and the product grid. Each tile is a bead strand drawn in CSS; note that the 2&nbsp;mm fuchsia strand really does render finer than the 8&nbsp;mm rounds.</figcaption>
+  </figure>
+</section>
+
+<!-- ================= 12. HONEST NOTES ================= -->
+<section class="avoid">
+  <p class="eyebrow">Section 12</p>
+  <h2>Placeholders still in the build</h2>
+
+  <div class="todo">
+    <h3>These must be filled in before the site is used commercially</h3>
+    <p>
+      Every one is marked with a <code>TODO</code> comment in the source, so a
+      single search finds them all.
+    </p>
+    <ul>
+      <li><strong>Contact details</strong> — WhatsApp number, email address, Instagram handle and city are placeholders</li>
+      <li><strong>Prices and lead times</strong> — plausible figures, not confirmed with the owner</li>
+      <li><strong>Formspree endpoint</strong> — not yet connected. The form validates correctly and then states plainly that it is not connected, rather than pretending a message was sent</li>
+      <li><strong>Testimonials</strong> — sample copy. Attributed to first names and cities only, so no real person is quoted saying something they did not say. Must be replaced with genuine customer quotes</li>
+      <li><strong>About page narrative</strong> — written from what the product itself shows, and should be replaced with the owner's own words</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= 13. LINKS AGAIN ================= -->
+<section class="avoid">
+  <div class="links">
+    <h2>Submission links</h2>
+    <dl>
+      <div>
+        <dt>Live website (GitHub Pages)</dt>
+        <dd><a href="https://YOUR-USERNAME.github.io/eka-designs/">https://YOUR-USERNAME.github.io/eka-designs/</a></dd>
+      </div>
+      <div>
+        <dt>Source code repository (GitHub)</dt>
+        <dd><a href="https://github.com/YOUR-USERNAME/eka-designs">https://github.com/YOUR-USERNAME/eka-designs</a></dd>
+      </div>
+    </dl>
+  </div>
+  <p style="font-size:8.5pt;color:var(--ink-soft)">
+    Product photograph and the "Eka designs" wordmark belong to the business and
+    are used with the owner's permission. Site built as a course project.
+  </p>
+</section>
+
+</body>
+</html>
